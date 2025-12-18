@@ -200,12 +200,27 @@ element.scrollIntoView({ behavior: "smooth" });
 
 ### Desktop View
 
-![Desktop Hero](screenshots/desktop-hero.png)
-![Desktop Stats](screenshots/desktop-stats.png)
+<img width="1906" height="1002" alt="Ekran Resmi 2025-12-18 01 40 24" src="https://github.com/user-attachments/assets/b72ab904-c182-4e78-a9c8-5b4af0dea07a" />
+<img width="1906" height="1002" alt="Ekran Resmi 2025-12-18 01 40 44" src="https://github.com/user-attachments/assets/bb85681e-5dfb-4e6f-9444-df2b067cc6a1" />
+<img width="1906" height="1002" alt="Ekran Resmi 2025-12-18 01 41 17" src="https://github.com/user-attachments/assets/867a1e63-dff2-44ff-8ec7-11a500d284c6" />
+<img width="1906" height="1002" alt="Ekran Resmi 2025-12-18 01 41 01" src="https://github.com/user-attachments/assets/ff7db739-5691-4cf9-b598-79e2aaea64aa" />
+<img width="1906" height="1002" alt="Ekran Resmi 2025-12-18 01 41 51" src="https://github.com/user-attachments/assets/8ac56c5a-e2fe-443f-8c64-82dfc1f2de06" />
+<img width="1906" height="1002" alt="Ekran Resmi 2025-12-18 01 42 08" src="https://github.com/user-attachments/assets/e2e64b69-b50d-4825-a809-6e0a288c588f" />
+<img width="1906" height="1002" alt="Ekran Resmi 2025-12-18 01 42 20" src="https://github.com/user-attachments/assets/d1f575f0-b268-4ac8-af5f-4b768ece8627" />
+
 
 ### Mobile View
 
-![Mobile](screenshots/mobile-view.png)
+<img width="1206" height="2622" alt="IMG_2239" src="https://github.com/user-attachments/assets/ad2e597c-6fa3-4e4b-bc43-1b8f5189bfc4" />
+<img width="1206" height="2622" alt="IMG_2240" src="https://github.com/user-attachments/assets/eb1d918f-41fc-4576-93eb-0e8eb3698003" />
+<img width="1206" height="2622" alt="IMG_2241" src="https://github.com/user-attachments/assets/2993d85c-4858-44c9-ac81-e6fbb7c86c4b" />
+<img width="1206" height="2622" alt="IMG_2242" src="https://github.com/user-attachments/assets/cc0768c0-8a87-4cca-8ee0-15221690820c" />
+<img width="1206" height="2622" alt="IMG_2243" src="https://github.com/user-attachments/assets/22fe6f8e-05fc-4c8d-96c8-5cff8b866449" />
+<img width="1206" height="2622" alt="IMG_2244" src="https://github.com/user-attachments/assets/a0c605bd-ac15-45e1-ad2d-3fa8b97e8bbf" />
+<img width="1206" height="2622" alt="IMG_2245" src="https://github.com/user-attachments/assets/f4174e4e-8289-445c-ba6c-6867fe6464f1" />
+<img width="1206" height="2622" alt="IMG_2248" src="https://github.com/user-attachments/assets/ba0b8226-3876-4739-8a86-d474616476fc" />
+<img width="1206" height="2622" alt="IMG_2249" src="https://github.com/user-attachments/assets/6eef3ebf-8bd9-4dd5-aae1-8900487267e7" />
+<img width="1206" height="2622" alt="IMG_2250" src="https://github.com/user-attachments/assets/a377f7ea-6b8a-4d2e-a341-ed929f736fb4" />
 
 ---
 
